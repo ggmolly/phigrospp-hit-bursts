@@ -19,11 +19,11 @@ local STYLES = {
 
 local preview -- the bursts of the settings' preview row, while the settings show it
 
-local enabled = setting("Show hit bursts", true, TAB)
-local style = setting("Style", "Phigros", { "Phigros", "osu!" }, TAB)
-local perfects = setting("Show them on perfect hits", true, TAB)
-local slides = setting("Show them on drags and flicks", false, TAB)
-local size = setting("Size", 1.0, { 0.5, 2 }, TAB)
+local enabled = setting("Show hit bursts", true, { tab = TAB })
+local style = setting("Style", "Phigros", { "Phigros", "osu!", tab = TAB })
+local perfects = setting("Show them on perfect hits", true, { tab = TAB })
+local slides = setting("Show them on drags and flicks", false, { tab = TAB })
+local size = setting("Size", 1.0, { 0.5, 2, tab = TAB })
 
 local bursts, live, cursor = {}, {}, 1
 
@@ -122,7 +122,7 @@ row(190, function(area)
     preview[i].transform.anchorMin, preview[i].transform.anchorMax = { i / (#JUDGEMENTS + 1), 0.5 }, { i / (#JUDGEMENTS + 1), 0.5 }
   end
   preview.scale = area:GetComponentInParent(UE.Canvas, true).scaleFactor -- the row isn't in screen pixels
-end, TAB)
+end, { tab = TAB })
 
 on("update", function()
   local t = now()

@@ -26,4 +26,4 @@ The mod adds a **Hit bursts** tab to the settings. Its last row plays the four b
 
 Phigros++ tells mods where each hit lands on screen (`hit.x` and `hit.y` in `on("hit")`), so the mod only draws: a pool of texts on a canvas over the game, moved and faded every frame. The animation is the one of osu!'s `LegacyJudgementPieceOld`.
 
-It needs a Phigros++ newer than 0.1.0-beta.12, for where hits land and for the preview row of its settings.
+It needs Phigros++ 1.2.3 or newer, which takes the tab of its settings in an options table.
