@@ -1,5 +1,7 @@
 # Hit bursts
 
+[![License](https://img.shields.io/github/license/ggmolly/phigrospp-hit-bursts)](LICENSE)
+
 A mod for [Phigros++](https://github.com/ggmolly/PhigrosPlusPlus) that pops the judgement of each note where it is judged: Perfect, Good, Bad or Miss, in the game's own colours. A hit pops in over a tenth of a second and fades out half a second later, and a miss tilts and falls, the way osu!'s classic judgements move.
 
 ![Perfect popping over each note as it is hit](preview.gif)
