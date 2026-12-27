@@ -19,11 +19,16 @@ local STYLES = {
 
 local preview -- the bursts of the settings' preview row, while the settings show it
 
-local enabled = setting("Show hit bursts", true, { tab = TAB })
-local style = setting("Style", "Phigros", { "Phigros", "osu!", tab = TAB })
-local perfects = setting("Show them on perfect hits", true, { tab = TAB })
-local slides = setting("Show them on drags and flicks", false, { tab = TAB })
-local size = setting("Size", 1.0, { 0.5, 2, tab = TAB })
+local SONG, LOOK = "During a song", "Look"
+category(SONG, "play", { tab = TAB })
+category(LOOK, "eye", { tab = TAB })
+local enabled = setting("Show hit bursts", true, { tab = TAB, category = SONG })
+local perfects = setting("Show them on perfect hits", true, { tab = TAB, category = SONG, shown = enabled,
+  hint = "Off, only what went wrong pops" })
+local slides = setting("Show them on drags and flicks", false, { tab = TAB, category = SONG, shown = enabled,
+  hint = "A missed one always shows" })
+local style = setting("Style", "Phigros", { "Phigros", "osu!", tab = TAB, category = LOOK, shown = enabled })
+local size = setting("Size", 1.0, { 0.5, 2, step = 0.05, unit = "×", tab = TAB, category = LOOK, shown = enabled })
 
 local bursts, live, cursor = {}, {}, 1
 
@@ -122,7 +127,7 @@ row(190, function(area)
     preview[i].transform.anchorMin, preview[i].transform.anchorMax = { i / (#JUDGEMENTS + 1), 0.5 }, { i / (#JUDGEMENTS + 1), 0.5 }
   end
   preview.scale = area:GetComponentInParent(UE.Canvas, true).scaleFactor -- the row isn't in screen pixels
-end, { tab = TAB })
+end, { tab = TAB, category = LOOK, shown = enabled })
 
 on("update", function()
   local t = now()

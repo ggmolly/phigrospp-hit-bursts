@@ -19,13 +19,13 @@ The mod adds a **Hit bursts** tab to the settings. Its last row plays the four b
 | Setting | |
 |---|---|
 | Show hit bursts | Turns them all off without disabling the mod |
-| Style | `Phigros` for the game's words in its colours, `osu!` for 300, 100, 50 and a cross |
 | Show them on perfect hits | Off leaves only what went wrong on screen |
 | Show them on drags and flicks | Off by default, a stream of drags fills the screen with them. A missed one always shows |
+| Style | `Phigros` for the game's words in its colours, `osu!` for 300, 100, 50 and a cross |
 | Size | From half to twice their size |
 
 ## How it works
 
 Phigros++ tells mods where each hit lands on screen (`hit.x` and `hit.y` in `on("hit")`), so the mod only draws: a pool of texts on a canvas over the game, moved and faded every frame. The animation is the one of osu!'s `LegacyJudgementPieceOld`.
 
-It needs Phigros++ 1.2.3 or newer, which takes the tab of its settings in an options table.
+It needs Phigros++ 1.12.0 or newer, which groups settings under headers.
