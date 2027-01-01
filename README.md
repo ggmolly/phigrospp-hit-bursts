@@ -14,14 +14,14 @@ Open the **Mods** tab of the game's settings and pick Hit bursts in the catalog,
 
 The mod adds a **Hit bursts** tab to the settings. Its last row plays the four bursts over and over, as the style and the size picked make them.
 
-![Perfect in yellow, Good in blue, Bad in red and Miss in grey](judgements.png)
+![Perfect in yellow, Good in blue, Bad in red and Miss in gray](judgements.png)
 
 | Setting | |
 |---|---|
 | Show hit bursts | Turns them all off without disabling the mod |
 | Show them on perfect hits | Off leaves only what went wrong on screen |
 | Show them on drags and flicks | Off by default, a stream of drags fills the screen with them. A missed one always shows |
-| Style | `Phigros` for the game's words in its colours, `osu!` for 300, 100, 50 and a cross |
+| Style | `Phigros` for the game's words in its colors, `osu!` for 300, 100, 50 and a cross |
 | Size | From half to twice their size |
 
 ## How it works
