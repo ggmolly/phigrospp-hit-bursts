@@ -1,5 +1,5 @@
--- hit bursts: Perfect, Good, Bad or Miss pops where each note is judged, in the game's colours, or 300, 100, 50 and
--- a cross as osu! does. timings are those of osu!'s legacy judgements (LegacyJudgementPieceOld): fade in over 120 ms,
+-- hit bursts: Perfect, Good, Bad or Miss pops where each note is judged, in the game's colors, or 300, 100, 50 and
+-- a cross as osu! does. timings are those of osu!'s legacy judgments (LegacyJudgementPieceOld): fade in over 120 ms,
 -- out over 600 ms from 500 ms, the pop of a hit and the drop of a miss
 
 local UE = CS.UnityEngine
@@ -8,7 +8,7 @@ local FADE_IN, FADE_OUT_AT, FADE_OUT = 0.12, 0.5, 0.6 -- seconds
 local LIFE = FADE_OUT_AT + FADE_OUT
 local POOL = 32 -- texts, reused: nothing is made while a song plays
 local JUDGEMENTS = { "perfect", "good", "bad", "miss" }
--- what each style writes, how big next to a "300", and its colours: the game's own for its words (the yellow of a
+-- what each style writes, how big next to a "300", and its colors: the game's own for its words (the yellow of a
 -- perfect, the blue of a good, the red of a bad note), osu!'s for its numbers
 local STYLES = {
   Phigros = { perfect = "Perfect", good = "Good", bad = "Bad", miss = "Miss", scale = 0.8,
@@ -117,7 +117,7 @@ on("hit", function(hit)
   end
 end)
 
--- the settings show one burst of each judgement, over and over, as the style and the size picked make them
+-- the settings show one burst of each judgment, over and over, as the style and the size picked make them
 row(190, function(area)
   local font = UE.Object.FindObjectOfType(UE.UI.Text).font
   preview = {}
